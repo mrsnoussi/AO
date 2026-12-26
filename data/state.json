@@ -8212,10 +8212,14 @@
         {
           "date": "2026-10-25",
           "price_eur": 567.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 655.0
         }
       ],
-      "last_price_eur": 567.0,
-      "last_seen": "2026-10-25T11:08:30.381806+00:00",
+      "last_price_eur": 655.0,
+      "last_seen": "2026-12-26T12:46:38.366557+00:00",
       "lowest_price_eur": 555.0,
       "lowest_seen_date": "2026-10-23",
       "nights": 18
@@ -8231,10 +8235,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 822.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 826.0
         }
       ],
-      "last_price_eur": 822.0,
-      "last_seen": "2026-12-25T13:28:30.572897+00:00",
+      "last_price_eur": 826.0,
+      "last_seen": "2026-12-26T12:46:38.366694+00:00",
       "lowest_price_eur": 822.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -8963,10 +8971,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 668.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 671.0
         }
       ],
-      "last_price_eur": 668.0,
-      "last_seen": "2026-12-25T13:28:30.572850+00:00",
+      "last_price_eur": 671.0,
+      "last_seen": "2026-12-26T12:46:38.366612+00:00",
       "lowest_price_eur": 667.0,
       "lowest_seen_date": "2026-12-09",
       "nights": 20
@@ -9358,10 +9370,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 792.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 795.0
         }
       ],
-      "last_price_eur": 792.0,
-      "last_seen": "2026-12-25T13:28:30.572892+00:00",
+      "last_price_eur": 795.0,
+      "last_seen": "2026-12-26T12:46:38.366687+00:00",
       "lowest_price_eur": 607.0,
       "lowest_seen_date": "2026-11-30",
       "nights": 14
@@ -9444,10 +9460,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 841.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 845.0
         }
       ],
-      "last_price_eur": 841.0,
-      "last_seen": "2026-12-25T13:28:30.572902+00:00",
+      "last_price_eur": 845.0,
+      "last_seen": "2026-12-26T12:46:38.366701+00:00",
       "lowest_price_eur": 639.0,
       "lowest_seen_date": "2026-12-16",
       "nights": 14
@@ -9675,10 +9695,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 720.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 724.0
         }
       ],
-      "last_price_eur": 720.0,
-      "last_seen": "2026-12-25T13:28:30.572880+00:00",
+      "last_price_eur": 724.0,
+      "last_seen": "2026-12-26T12:46:38.366662+00:00",
       "lowest_price_eur": 645.0,
       "lowest_seen_date": "2026-12-16",
       "nights": 14
@@ -9941,10 +9965,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 655.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 658.0
         }
       ],
-      "last_price_eur": 655.0,
-      "last_seen": "2026-12-25T13:28:30.572830+00:00",
+      "last_price_eur": 658.0,
+      "last_seen": "2026-12-26T12:46:38.366568+00:00",
       "lowest_price_eur": 655.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -10038,6 +10066,21 @@
       "lowest_price_eur": 667.0,
       "lowest_seen_date": "2026-12-18",
       "nights": 15
+    },
+    "BKK|2027-01-23|20": {
+      "depart_date": "2027-01-23",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 661.0
+        }
+      ],
+      "last_price_eur": 661.0,
+      "last_seen": "2026-12-26T12:46:38.366583+00:00",
+      "lowest_price_eur": 661.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 20
     },
     "BKK|2027-01-24|20": {
       "depart_date": "2027-01-24",
@@ -10451,10 +10494,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 653.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 656.0
         }
       ],
-      "last_price_eur": 653.0,
-      "last_seen": "2026-12-25T13:28:30.572825+00:00",
+      "last_price_eur": 656.0,
+      "last_seen": "2026-12-26T12:46:38.366562+00:00",
       "lowest_price_eur": 596.0,
       "lowest_seen_date": "2026-12-18",
       "nights": 20
@@ -11015,10 +11062,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 664.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 668.0
         }
       ],
-      "last_price_eur": 664.0,
-      "last_seen": "2026-12-25T13:28:30.572845+00:00",
+      "last_price_eur": 668.0,
+      "last_seen": "2026-12-26T12:46:38.366598+00:00",
       "lowest_price_eur": 557.0,
       "lowest_seen_date": "2026-11-14",
       "nights": 14
@@ -11034,10 +11085,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 624.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 627.0
         }
       ],
-      "last_price_eur": 624.0,
-      "last_seen": "2026-12-25T13:28:30.572790+00:00",
+      "last_price_eur": 627.0,
+      "last_seen": "2026-12-26T12:46:38.366493+00:00",
       "lowest_price_eur": 623.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 16
@@ -11210,10 +11265,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 601.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 603.0
         }
       ],
-      "last_price_eur": 601.0,
-      "last_seen": "2026-12-25T13:28:30.572769+00:00",
+      "last_price_eur": 603.0,
+      "last_seen": "2026-12-26T12:46:38.366465+00:00",
       "lowest_price_eur": 558.0,
       "lowest_seen_date": "2026-12-20",
       "nights": 14
@@ -11594,10 +11653,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 686.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 689.0
         }
       ],
-      "last_price_eur": 686.0,
-      "last_seen": "2026-12-25T13:28:30.572871+00:00",
+      "last_price_eur": 689.0,
+      "last_seen": "2026-12-26T12:46:38.366638+00:00",
       "lowest_price_eur": 535.0,
       "lowest_seen_date": "2026-11-05",
       "nights": 19
@@ -12927,10 +12990,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 680.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 683.0
         }
       ],
-      "last_price_eur": 680.0,
-      "last_seen": "2026-12-25T13:28:30.572863+00:00",
+      "last_price_eur": 683.0,
+      "last_seen": "2026-12-26T12:46:38.366627+00:00",
       "lowest_price_eur": 627.0,
       "lowest_seen_date": "2026-11-27",
       "nights": 14
@@ -13465,10 +13532,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 638.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 641.0
         }
       ],
-      "last_price_eur": 638.0,
-      "last_seen": "2026-12-25T13:28:30.572809+00:00",
+      "last_price_eur": 641.0,
+      "last_seen": "2026-12-26T12:46:38.366533+00:00",
       "lowest_price_eur": 638.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 17
@@ -14429,10 +14500,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 619.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 622.0
         }
       ],
-      "last_price_eur": 619.0,
-      "last_seen": "2026-12-25T13:28:30.572786+00:00",
+      "last_price_eur": 622.0,
+      "last_seen": "2026-12-26T12:46:38.366488+00:00",
       "lowest_price_eur": 619.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 17
@@ -14744,10 +14819,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 578.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 581.0
         }
       ],
-      "last_price_eur": 578.0,
-      "last_seen": "2026-12-25T13:28:30.572760+00:00",
+      "last_price_eur": 581.0,
+      "last_seen": "2026-12-26T12:46:38.366448+00:00",
       "lowest_price_eur": 492.0,
       "lowest_seen_date": "2026-11-15",
       "nights": 14
@@ -14967,10 +15046,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 570.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 572.0
         }
       ],
-      "last_price_eur": 570.0,
-      "last_seen": "2026-12-25T13:28:30.572755+00:00",
+      "last_price_eur": 572.0,
+      "last_seen": "2026-12-26T12:46:38.366436+00:00",
       "lowest_price_eur": 535.0,
       "lowest_seen_date": "2026-10-25",
       "nights": 14
@@ -15589,10 +15672,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 617.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 620.0
         }
       ],
-      "last_price_eur": 617.0,
-      "last_seen": "2026-12-25T13:28:30.572782+00:00",
+      "last_price_eur": 620.0,
+      "last_seen": "2026-12-26T12:46:38.366481+00:00",
       "lowest_price_eur": 505.0,
       "lowest_seen_date": "2026-10-23",
       "nights": 14
@@ -15806,6 +15893,21 @@
       "lowest_seen_date": "2026-11-22",
       "nights": 14
     },
+    "BKK|2027-03-12|17": {
+      "depart_date": "2027-03-12",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 579.0
+        }
+      ],
+      "last_price_eur": 579.0,
+      "last_seen": "2026-12-26T12:46:38.366442+00:00",
+      "lowest_price_eur": 579.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 17
+    },
     "BKK|2027-03-13|17": {
       "depart_date": "2027-03-13",
       "destination": "BKK",
@@ -15884,10 +15986,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 595.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 598.0
         }
       ],
-      "last_price_eur": 595.0,
-      "last_seen": "2026-12-25T13:28:30.572765+00:00",
+      "last_price_eur": 598.0,
+      "last_seen": "2026-12-26T12:46:38.366455+00:00",
       "lowest_price_eur": 595.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -16083,6 +16189,21 @@
       "lowest_seen_date": "2026-11-12",
       "nights": 21
     },
+    "BKK|2027-03-16|17": {
+      "depart_date": "2027-03-16",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 631.0
+        }
+      ],
+      "last_price_eur": 631.0,
+      "last_seen": "2026-12-26T12:46:38.366509+00:00",
+      "lowest_price_eur": 631.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 17
+    },
     "BKK|2027-03-17|14": {
       "depart_date": "2027-03-17",
       "destination": "BKK",
@@ -16217,13 +16338,32 @@
         {
           "date": "2026-12-07",
           "price_eur": 629.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 669.0
         }
       ],
-      "last_price_eur": 629.0,
-      "last_seen": "2026-12-07T18:58:13.778831+00:00",
+      "last_price_eur": 669.0,
+      "last_seen": "2026-12-26T12:46:38.366605+00:00",
       "lowest_price_eur": 577.0,
       "lowest_seen_date": "2026-11-05",
       "nights": 14
+    },
+    "BKK|2027-03-18|19": {
+      "depart_date": "2027-03-18",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 655.0
+        }
+      ],
+      "last_price_eur": 655.0,
+      "last_seen": "2026-12-26T12:46:38.366551+00:00",
+      "lowest_price_eur": 655.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 19
     },
     "BKK|2027-03-18|21": {
       "depart_date": "2027-03-18",
@@ -16886,6 +17026,21 @@
       "lowest_seen_date": "2026-10-23",
       "nights": 14
     },
+    "BKK|2027-03-23|16": {
+      "depart_date": "2027-03-23",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 688.0
+        }
+      ],
+      "last_price_eur": 688.0,
+      "last_seen": "2026-12-26T12:46:38.366633+00:00",
+      "lowest_price_eur": 688.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 16
+    },
     "BKK|2027-03-24|14": {
       "depart_date": "2027-03-24",
       "destination": "BKK",
@@ -16924,6 +17079,21 @@
       "lowest_price_eur": 698.0,
       "lowest_seen_date": "2026-10-23",
       "nights": 14
+    },
+    "BKK|2027-03-24|16": {
+      "depart_date": "2027-03-24",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 704.0
+        }
+      ],
+      "last_price_eur": 704.0,
+      "last_seen": "2026-12-26T12:46:38.366653+00:00",
+      "lowest_price_eur": 704.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 16
     },
     "BKK|2027-03-24|21": {
       "depart_date": "2027-03-24",
@@ -17015,6 +17185,21 @@
       "lowest_seen_date": "2026-10-24",
       "nights": 14
     },
+    "BKK|2027-03-25|17": {
+      "depart_date": "2027-03-25",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 694.0
+        }
+      ],
+      "last_price_eur": 694.0,
+      "last_seen": "2026-12-26T12:46:38.366646+00:00",
+      "lowest_price_eur": 694.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 17
+    },
     "BKK|2027-03-25|21": {
       "depart_date": "2027-03-25",
       "destination": "BKK",
@@ -17053,6 +17238,21 @@
       "lowest_price_eur": 633.0,
       "lowest_seen_date": "2026-11-06",
       "nights": 21
+    },
+    "BKK|2027-03-26|17": {
+      "depart_date": "2027-03-26",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 762.0
+        }
+      ],
+      "last_price_eur": 762.0,
+      "last_seen": "2026-12-26T12:46:38.366674+00:00",
+      "lowest_price_eur": 762.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 17
     },
     "BKK|2027-03-26|18": {
       "depart_date": "2027-03-26",
@@ -17127,6 +17327,21 @@
       "lowest_price_eur": 773.0,
       "lowest_seen_date": "2026-11-05",
       "nights": 21
+    },
+    "BKK|2027-03-28|17": {
+      "depart_date": "2027-03-28",
+      "destination": "BKK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 627.0
+        }
+      ],
+      "last_price_eur": 627.0,
+      "last_seen": "2026-12-26T12:46:38.366499+00:00",
+      "lowest_price_eur": 627.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 17
     },
     "BKK|2027-03-28|21": {
       "depart_date": "2027-03-28",
@@ -18023,10 +18238,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 630.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 633.0
         }
       ],
-      "last_price_eur": 630.0,
-      "last_seen": "2026-12-25T13:28:30.572797+00:00",
+      "last_price_eur": 633.0,
+      "last_seen": "2026-12-26T12:46:38.366516+00:00",
       "lowest_price_eur": 630.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -18245,10 +18464,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 657.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 660.0
         }
       ],
-      "last_price_eur": 657.0,
-      "last_seen": "2026-12-25T13:28:30.572834+00:00",
+      "last_price_eur": 660.0,
+      "last_seen": "2026-12-26T12:46:38.366577+00:00",
       "lowest_price_eur": 654.0,
       "lowest_seen_date": "2026-12-18",
       "nights": 16
@@ -18366,10 +18589,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 640.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 643.0
         }
       ],
-      "last_price_eur": 640.0,
-      "last_seen": "2026-12-25T13:28:30.572814+00:00",
+      "last_price_eur": 643.0,
+      "last_seen": "2026-12-26T12:46:38.366540+00:00",
       "lowest_price_eur": 640.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 14
@@ -18381,10 +18608,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 637.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 640.0
         }
       ],
-      "last_price_eur": 637.0,
-      "last_seen": "2026-12-25T13:28:30.572805+00:00",
+      "last_price_eur": 640.0,
+      "last_seen": "2026-12-26T12:46:38.366525+00:00",
       "lowest_price_eur": 637.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 14
@@ -18412,10 +18643,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 680.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 683.0
         }
       ],
-      "last_price_eur": 680.0,
-      "last_seen": "2026-12-25T13:28:30.572858+00:00",
+      "last_price_eur": 683.0,
+      "last_seen": "2026-12-26T12:46:38.366622+00:00",
       "lowest_price_eur": 638.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -18896,10 +19131,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 553.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 556.0
         }
       ],
-      "last_price_eur": 553.0,
-      "last_seen": "2026-12-25T13:28:30.572730+00:00",
+      "last_price_eur": 556.0,
+      "last_seen": "2026-12-26T12:46:38.366410+00:00",
       "lowest_price_eur": 553.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -18915,10 +19154,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 554.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 556.0
         }
       ],
-      "last_price_eur": 554.0,
-      "last_seen": "2026-12-25T13:28:30.572748+00:00",
+      "last_price_eur": 556.0,
+      "last_seen": "2026-12-26T12:46:38.366426+00:00",
       "lowest_price_eur": 554.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -19150,10 +19393,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 616.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 619.0
         }
       ],
-      "last_price_eur": 616.0,
-      "last_seen": "2026-12-25T13:28:30.572778+00:00",
+      "last_price_eur": 619.0,
+      "last_seen": "2026-12-26T12:46:38.366476+00:00",
       "lowest_price_eur": 616.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 15
@@ -19173,10 +19420,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 664.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 667.0
         }
       ],
-      "last_price_eur": 664.0,
-      "last_seen": "2026-12-25T13:28:30.572841+00:00",
+      "last_price_eur": 667.0,
+      "last_seen": "2026-12-26T12:46:38.366593+00:00",
       "lowest_price_eur": 663.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -27139,10 +27390,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 753.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 756.0
         }
       ],
-      "last_price_eur": 753.0,
-      "last_seen": "2026-12-25T13:28:29.736545+00:00",
+      "last_price_eur": 756.0,
+      "last_seen": "2026-12-26T12:46:37.755351+00:00",
       "lowest_price_eur": 752.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 16
@@ -27393,10 +27648,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 761.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 765.0
         }
       ],
-      "last_price_eur": 761.0,
-      "last_seen": "2026-12-25T13:28:29.736569+00:00",
+      "last_price_eur": 765.0,
+      "last_seen": "2026-12-26T12:46:37.755373+00:00",
       "lowest_price_eur": 587.0,
       "lowest_seen_date": "2026-09-26",
       "nights": 14
@@ -28434,6 +28693,21 @@
       "lowest_seen_date": "2026-10-13",
       "nights": 14
     },
+    "HKT|2027-01-18|16": {
+      "depart_date": "2027-01-18",
+      "destination": "HKT",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 691.0
+        }
+      ],
+      "last_price_eur": 691.0,
+      "last_seen": "2026-12-26T12:46:37.755214+00:00",
+      "lowest_price_eur": 691.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 16
+    },
     "HKT|2027-01-18|20": {
       "depart_date": "2027-01-18",
       "destination": "HKT",
@@ -29086,10 +29360,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 656.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 659.0
         }
       ],
-      "last_price_eur": 656.0,
-      "last_seen": "2026-12-25T13:28:29.736428+00:00",
+      "last_price_eur": 659.0,
+      "last_seen": "2026-12-26T12:46:37.755181+00:00",
       "lowest_price_eur": 656.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 18
@@ -29109,10 +29387,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 688.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 691.0
         }
       ],
-      "last_price_eur": 688.0,
-      "last_seen": "2026-12-25T13:28:29.736453+00:00",
+      "last_price_eur": 691.0,
+      "last_seen": "2026-12-26T12:46:37.755210+00:00",
       "lowest_price_eur": 687.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 17
@@ -29422,10 +29704,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 741.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 744.0
         }
       ],
-      "last_price_eur": 741.0,
-      "last_seen": "2026-12-25T13:28:29.736539+00:00",
+      "last_price_eur": 744.0,
+      "last_seen": "2026-12-26T12:46:37.755342+00:00",
       "lowest_price_eur": 647.0,
       "lowest_seen_date": "2026-12-06",
       "nights": 15
@@ -30544,10 +30830,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 622.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 625.0
         }
       ],
-      "last_price_eur": 622.0,
-      "last_seen": "2026-12-25T13:28:29.736401+00:00",
+      "last_price_eur": 625.0,
+      "last_seen": "2026-12-26T12:46:37.755147+00:00",
       "lowest_price_eur": 622.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -30563,10 +30853,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 603.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 606.0
         }
       ],
-      "last_price_eur": 603.0,
-      "last_seen": "2026-12-25T13:28:29.736388+00:00",
+      "last_price_eur": 606.0,
+      "last_seen": "2026-12-26T12:46:37.755129+00:00",
       "lowest_price_eur": 558.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 18
@@ -30590,10 +30884,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 625.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 628.0
         }
       ],
-      "last_price_eur": 625.0,
-      "last_seen": "2026-12-25T13:28:29.736407+00:00",
+      "last_price_eur": 628.0,
+      "last_seen": "2026-12-26T12:46:37.755152+00:00",
       "lowest_price_eur": 599.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 21
@@ -30751,10 +31049,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 682.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 685.0
         }
       ],
-      "last_price_eur": 682.0,
-      "last_seen": "2026-12-25T13:28:29.736444+00:00",
+      "last_price_eur": 685.0,
+      "last_seen": "2026-12-26T12:46:37.755203+00:00",
       "lowest_price_eur": 682.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -30850,10 +31152,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 622.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 625.0
         }
       ],
-      "last_price_eur": 622.0,
-      "last_seen": "2026-12-25T13:28:29.736397+00:00",
+      "last_price_eur": 625.0,
+      "last_seen": "2026-12-26T12:46:37.755141+00:00",
       "lowest_price_eur": 555.0,
       "lowest_seen_date": "2026-10-17",
       "nights": 15
@@ -31222,10 +31528,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 644.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 647.0
         }
       ],
-      "last_price_eur": 644.0,
-      "last_seen": "2026-12-25T13:28:29.736413+00:00",
+      "last_price_eur": 647.0,
+      "last_seen": "2026-12-26T12:46:37.755165+00:00",
       "lowest_price_eur": 644.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 21
@@ -31388,10 +31698,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 553.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 574.0
         }
       ],
-      "last_price_eur": 553.0,
-      "last_seen": "2026-12-25T13:28:29.736355+00:00",
+      "last_price_eur": 574.0,
+      "last_seen": "2026-12-26T12:46:37.755107+00:00",
       "lowest_price_eur": 553.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 15
@@ -32196,6 +32510,21 @@
       "lowest_seen_date": "2026-12-16",
       "nights": 15
     },
+    "HKT|2027-03-09|16": {
+      "depart_date": "2027-03-09",
+      "destination": "HKT",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 637.0
+        }
+      ],
+      "last_price_eur": 637.0,
+      "last_seen": "2026-12-26T12:46:37.755160+00:00",
+      "lowest_price_eur": 637.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 16
+    },
     "HKT|2027-03-10|14": {
       "depart_date": "2027-03-10",
       "destination": "HKT",
@@ -32471,10 +32800,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 646.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 649.0
         }
       ],
-      "last_price_eur": 646.0,
-      "last_seen": "2026-12-25T13:28:29.736419+00:00",
+      "last_price_eur": 649.0,
+      "last_seen": "2026-12-26T12:46:37.755170+00:00",
       "lowest_price_eur": 595.0,
       "lowest_seen_date": "2026-12-07",
       "nights": 21
@@ -32678,10 +33011,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 717.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 721.0
         }
       ],
-      "last_price_eur": 717.0,
-      "last_seen": "2026-12-25T13:28:29.736484+00:00",
+      "last_price_eur": 721.0,
+      "last_seen": "2026-12-26T12:46:37.755261+00:00",
       "lowest_price_eur": 717.0,
       "lowest_seen_date": "2026-12-06",
       "nights": 21
@@ -32878,10 +33215,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 661.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 664.0
         }
       ],
-      "last_price_eur": 661.0,
-      "last_seen": "2026-12-25T13:28:29.736432+00:00",
+      "last_price_eur": 664.0,
+      "last_seen": "2026-12-26T12:46:37.755187+00:00",
       "lowest_price_eur": 655.0,
       "lowest_seen_date": "2026-11-12",
       "nights": 21
@@ -33123,10 +33464,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 648.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 651.0
         }
       ],
-      "last_price_eur": 648.0,
-      "last_seen": "2026-12-25T13:28:29.736423+00:00",
+      "last_price_eur": 651.0,
+      "last_seen": "2026-12-26T12:46:37.755175+00:00",
       "lowest_price_eur": 648.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 19
@@ -33142,10 +33487,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 721.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 725.0
         }
       ],
-      "last_price_eur": 721.0,
-      "last_seen": "2026-12-25T13:28:29.736502+00:00",
+      "last_price_eur": 725.0,
+      "last_seen": "2026-12-26T12:46:37.755279+00:00",
       "lowest_price_eur": 721.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -33197,10 +33546,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 739.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 742.0
         }
       ],
-      "last_price_eur": 739.0,
-      "last_seen": "2026-12-25T13:28:29.736534+00:00",
+      "last_price_eur": 742.0,
+      "last_seen": "2026-12-26T12:46:37.755335+00:00",
       "lowest_price_eur": 657.0,
       "lowest_seen_date": "2026-11-12",
       "nights": 21
@@ -33743,10 +34096,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 761.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 764.0
         }
       ],
-      "last_price_eur": 761.0,
-      "last_seen": "2026-12-25T13:28:29.736566+00:00",
+      "last_price_eur": 764.0,
+      "last_seen": "2026-12-26T12:46:37.755368+00:00",
       "lowest_price_eur": 630.0,
       "lowest_seen_date": "2026-10-31",
       "nights": 18
@@ -33786,10 +34143,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 735.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 739.0
         }
       ],
-      "last_price_eur": 735.0,
-      "last_seen": "2026-12-25T13:28:29.736522+00:00",
+      "last_price_eur": 739.0,
+      "last_seen": "2026-12-26T12:46:37.755324+00:00",
       "lowest_price_eur": 698.0,
       "lowest_seen_date": "2026-12-06",
       "nights": 21
@@ -33910,10 +34271,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 768.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 772.0
         }
       ],
-      "last_price_eur": 768.0,
-      "last_seen": "2026-12-25T13:28:29.736578+00:00",
+      "last_price_eur": 772.0,
+      "last_seen": "2026-12-26T12:46:37.755383+00:00",
       "lowest_price_eur": 768.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -34046,10 +34411,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 764.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 768.0
         }
       ],
-      "last_price_eur": 764.0,
-      "last_seen": "2026-12-25T13:28:29.736574+00:00",
+      "last_price_eur": 768.0,
+      "last_seen": "2026-12-26T12:46:37.755378+00:00",
       "lowest_price_eur": 764.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 17
@@ -34256,6 +34625,21 @@
       "lowest_seen_date": "2026-09-22",
       "nights": 21
     },
+    "HKT|2027-03-28|14": {
+      "depart_date": "2027-03-28",
+      "destination": "HKT",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 704.0
+        }
+      ],
+      "last_price_eur": 704.0,
+      "last_seen": "2026-12-26T12:46:37.755236+00:00",
+      "lowest_price_eur": 704.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 14
+    },
     "HKT|2027-03-28|15": {
       "depart_date": "2027-03-28",
       "destination": "HKT",
@@ -34267,10 +34651,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 757.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 761.0
         }
       ],
-      "last_price_eur": 757.0,
-      "last_seen": "2026-12-25T13:28:29.736558+00:00",
+      "last_price_eur": 761.0,
+      "last_seen": "2026-12-26T12:46:37.755364+00:00",
       "lowest_price_eur": 757.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 15
@@ -34318,10 +34706,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 724.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 727.0
         }
       ],
-      "last_price_eur": 724.0,
-      "last_seen": "2026-12-25T13:28:29.736507+00:00",
+      "last_price_eur": 727.0,
+      "last_seen": "2026-12-26T12:46:37.755295+00:00",
       "lowest_price_eur": 656.0,
       "lowest_seen_date": "2026-12-09",
       "nights": 16
@@ -34349,13 +34741,32 @@
         {
           "date": "2026-12-25",
           "price_eur": 736.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 740.0
         }
       ],
-      "last_price_eur": 736.0,
-      "last_seen": "2026-12-25T13:28:29.736529+00:00",
+      "last_price_eur": 740.0,
+      "last_seen": "2026-12-26T12:46:37.755329+00:00",
       "lowest_price_eur": 718.0,
       "lowest_seen_date": "2026-12-20",
       "nights": 18
+    },
+    "HKT|2027-03-28|20": {
+      "depart_date": "2027-03-28",
+      "destination": "HKT",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 715.0
+        }
+      ],
+      "last_price_eur": 715.0,
+      "last_seen": "2026-12-26T12:46:37.755251+00:00",
+      "lowest_price_eur": 715.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 20
     },
     "HKT|2027-03-28|21": {
       "depart_date": "2027-03-28",
@@ -34380,10 +34791,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 711.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 715.0
         }
       ],
-      "last_price_eur": 711.0,
-      "last_seen": "2026-12-25T13:28:29.736474+00:00",
+      "last_price_eur": 715.0,
+      "last_seen": "2026-12-26T12:46:37.755245+00:00",
       "lowest_price_eur": 695.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -34620,12 +35035,16 @@
         {
           "date": "2026-12-25",
           "price_eur": 759.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 730.0
         }
       ],
-      "last_price_eur": 759.0,
-      "last_seen": "2026-12-25T13:28:29.736562+00:00",
-      "lowest_price_eur": 759.0,
-      "lowest_seen_date": "2026-12-25",
+      "last_price_eur": 730.0,
+      "last_seen": "2026-12-26T12:46:37.755300+00:00",
+      "lowest_price_eur": 730.0,
+      "lowest_seen_date": "2026-12-26",
       "nights": 21
     },
     "HKT|2027-03-30|14": {
@@ -34799,10 +35218,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 720.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 723.0
         }
       ],
-      "last_price_eur": 720.0,
-      "last_seen": "2026-12-25T13:28:29.736493+00:00",
+      "last_price_eur": 723.0,
+      "last_seen": "2026-12-26T12:46:37.755272+00:00",
       "lowest_price_eur": 618.0,
       "lowest_seen_date": "2026-12-04",
       "nights": 14
@@ -34866,10 +35289,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 683.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 702.0
         }
       ],
-      "last_price_eur": 683.0,
-      "last_seen": "2026-12-25T13:28:29.736448+00:00",
+      "last_price_eur": 702.0,
+      "last_seen": "2026-12-26T12:46:37.755226+00:00",
       "lowest_price_eur": 683.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 15
@@ -34977,10 +35404,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 755.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 727.0
         }
       ],
-      "last_price_eur": 755.0,
-      "last_seen": "2026-12-25T13:28:29.736549+00:00",
+      "last_price_eur": 727.0,
+      "last_seen": "2026-12-26T12:46:37.755289+00:00",
       "lowest_price_eur": 616.0,
       "lowest_seen_date": "2026-12-04",
       "nights": 14
@@ -34992,10 +35423,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 775.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 779.0
         }
       ],
-      "last_price_eur": 775.0,
-      "last_seen": "2026-12-25T13:28:29.736590+00:00",
+      "last_price_eur": 779.0,
+      "last_seen": "2026-12-26T12:46:37.755398+00:00",
       "lowest_price_eur": 775.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 15
@@ -35042,10 +35477,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 727.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 731.0
         }
       ],
-      "last_price_eur": 727.0,
-      "last_seen": "2026-12-25T13:28:29.736512+00:00",
+      "last_price_eur": 731.0,
+      "last_seen": "2026-12-26T12:46:37.755313+00:00",
       "lowest_price_eur": 727.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 19
@@ -35205,10 +35644,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 756.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 760.0
         }
       ],
-      "last_price_eur": 756.0,
-      "last_seen": "2026-12-25T13:28:29.736553+00:00",
+      "last_price_eur": 760.0,
+      "last_seen": "2026-12-26T12:46:37.755357+00:00",
       "lowest_price_eur": 692.0,
       "lowest_seen_date": "2026-09-10",
       "nights": 14
@@ -35248,10 +35691,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 700.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 703.0
         }
       ],
-      "last_price_eur": 700.0,
-      "last_seen": "2026-12-25T13:28:29.736463+00:00",
+      "last_price_eur": 703.0,
+      "last_seen": "2026-12-26T12:46:37.755231+00:00",
       "lowest_price_eur": 700.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 15
@@ -35666,6 +36113,21 @@
       "lowest_seen_date": "2026-12-08",
       "nights": 14
     },
+    "HKT|2027-04-03|15": {
+      "depart_date": "2027-04-03",
+      "destination": "HKT",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 725.0
+        }
+      ],
+      "last_price_eur": 725.0,
+      "last_seen": "2026-12-26T12:46:37.755284+00:00",
+      "lowest_price_eur": 725.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 15
+    },
     "HKT|2027-04-03|18": {
       "depart_date": "2027-04-03",
       "destination": "HKT",
@@ -35783,10 +36245,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 714.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 718.0
         }
       ],
-      "last_price_eur": 714.0,
-      "last_seen": "2026-12-25T13:28:29.736479+00:00",
+      "last_price_eur": 718.0,
+      "last_seen": "2026-12-26T12:46:37.755256+00:00",
       "lowest_price_eur": 714.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 17
@@ -35926,10 +36392,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 695.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 698.0
         }
       ],
-      "last_price_eur": 695.0,
-      "last_seen": "2026-12-25T13:28:29.736459+00:00",
+      "last_price_eur": 698.0,
+      "last_seen": "2026-12-26T12:46:37.755221+00:00",
       "lowest_price_eur": 611.0,
       "lowest_seen_date": "2026-11-12",
       "nights": 14
@@ -36402,10 +36872,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 674.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 679.0
         }
       ],
-      "last_price_eur": 674.0,
-      "last_seen": "2026-12-25T13:28:29.736439+00:00",
+      "last_price_eur": 679.0,
+      "last_seen": "2026-12-26T12:46:37.755197+00:00",
       "lowest_price_eur": 532.0,
       "lowest_seen_date": "2026-10-13",
       "nights": 20
@@ -36421,10 +36895,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 733.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 737.0
         }
       ],
-      "last_price_eur": 733.0,
-      "last_seen": "2026-12-25T13:28:29.736517+00:00",
+      "last_price_eur": 737.0,
+      "last_seen": "2026-12-26T12:46:37.755318+00:00",
       "lowest_price_eur": 733.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -37380,10 +37858,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 717.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 721.0
         }
       ],
-      "last_price_eur": 717.0,
-      "last_seen": "2026-12-25T13:28:29.736488+00:00",
+      "last_price_eur": 721.0,
+      "last_seen": "2026-12-26T12:46:37.755267+00:00",
       "lowest_price_eur": 687.0,
       "lowest_seen_date": "2026-12-09",
       "nights": 14
@@ -37559,10 +38041,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 775.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 779.0
         }
       ],
-      "last_price_eur": 775.0,
-      "last_seen": "2026-12-25T13:28:29.736585+00:00",
+      "last_price_eur": 779.0,
+      "last_seen": "2026-12-26T12:46:37.755391+00:00",
       "lowest_price_eur": 749.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 14
@@ -42954,6 +43440,21 @@
       "lowest_seen_date": "2026-11-28",
       "nights": 14
     },
+    "JFK|2027-01-13|16": {
+      "depart_date": "2027-01-13",
+      "destination": "JFK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 533.0
+        }
+      ],
+      "last_price_eur": 533.0,
+      "last_seen": "2026-12-26T12:46:39.003743+00:00",
+      "lowest_price_eur": 533.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 16
+    },
     "JFK|2027-01-14|14": {
       "depart_date": "2027-01-14",
       "destination": "JFK",
@@ -42961,10 +43462,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 501.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 503.0
         }
       ],
-      "last_price_eur": 501.0,
-      "last_seen": "2026-12-25T13:28:31.560516+00:00",
+      "last_price_eur": 503.0,
+      "last_seen": "2026-12-26T12:46:39.003718+00:00",
       "lowest_price_eur": 501.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 14
@@ -42996,10 +43501,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 474.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 476.0
         }
       ],
-      "last_price_eur": 474.0,
-      "last_seen": "2026-12-25T13:28:31.560503+00:00",
+      "last_price_eur": 476.0,
+      "last_seen": "2026-12-26T12:46:39.003691+00:00",
       "lowest_price_eur": 474.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 17
@@ -43406,10 +43915,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 448.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 450.0
         }
       ],
-      "last_price_eur": 448.0,
-      "last_seen": "2026-12-25T13:28:31.560482+00:00",
+      "last_price_eur": 450.0,
+      "last_seen": "2026-12-26T12:46:39.003665+00:00",
       "lowest_price_eur": 412.0,
       "lowest_seen_date": "2026-12-17",
       "nights": 17
@@ -44075,10 +44588,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 481.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 481.0
         }
       ],
       "last_price_eur": 481.0,
-      "last_seen": "2026-12-25T13:28:31.560506+00:00",
+      "last_seen": "2026-12-26T12:46:39.003698+00:00",
       "lowest_price_eur": 445.0,
       "lowest_seen_date": "2026-12-06",
       "nights": 14
@@ -44246,10 +44763,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 456.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 458.0
         }
       ],
-      "last_price_eur": 456.0,
-      "last_seen": "2026-12-25T13:28:31.560496+00:00",
+      "last_price_eur": 458.0,
+      "last_seen": "2026-12-26T12:46:39.003682+00:00",
       "lowest_price_eur": 456.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 14
@@ -44269,10 +44790,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 505.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 507.0
         }
       ],
-      "last_price_eur": 505.0,
-      "last_seen": "2026-12-25T13:28:31.560519+00:00",
+      "last_price_eur": 507.0,
+      "last_seen": "2026-12-26T12:46:39.003724+00:00",
       "lowest_price_eur": 505.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -44292,10 +44817,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 444.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 447.0
         }
       ],
-      "last_price_eur": 444.0,
-      "last_seen": "2026-12-25T13:28:31.560472+00:00",
+      "last_price_eur": 447.0,
+      "last_seen": "2026-12-26T12:46:39.003650+00:00",
       "lowest_price_eur": 444.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 16
@@ -44350,10 +44879,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 453.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 455.0
         }
       ],
-      "last_price_eur": 453.0,
-      "last_seen": "2026-12-25T13:28:31.560492+00:00",
+      "last_price_eur": 455.0,
+      "last_seen": "2026-12-26T12:46:39.003677+00:00",
       "lowest_price_eur": 452.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 17
@@ -44443,10 +44976,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 451.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 453.0
         }
       ],
-      "last_price_eur": 451.0,
-      "last_seen": "2026-12-25T13:28:31.560487+00:00",
+      "last_price_eur": 453.0,
+      "last_seen": "2026-12-26T12:46:39.003672+00:00",
       "lowest_price_eur": 451.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 14
@@ -45268,6 +45805,21 @@
       "lowest_seen_date": "2026-09-30",
       "nights": 17
     },
+    "JFK|2027-06-11|21": {
+      "depart_date": "2027-06-11",
+      "destination": "JFK",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 569.0
+        }
+      ],
+      "last_price_eur": 569.0,
+      "last_seen": "2026-12-26T12:46:39.003755+00:00",
+      "lowest_price_eur": 569.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 21
+    },
     "JFK|2027-07-01|14": {
       "depart_date": "2027-07-01",
       "destination": "JFK",
@@ -45590,10 +46142,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 487.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 490.0
         }
       ],
-      "last_price_eur": 487.0,
-      "last_seen": "2026-12-25T13:28:31.560510+00:00",
+      "last_price_eur": 490.0,
+      "last_seen": "2026-12-26T12:46:39.003706+00:00",
       "lowest_price_eur": 487.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 14
@@ -45826,10 +46382,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 818.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 822.0
         }
       ],
-      "last_price_eur": 818.0,
-      "last_seen": "2026-12-25T13:28:30.344256+00:00",
+      "last_price_eur": 822.0,
+      "last_seen": "2026-12-26T12:46:38.188862+00:00",
       "lowest_price_eur": 818.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 16
@@ -45841,10 +46401,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 769.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 773.0
         }
       ],
-      "last_price_eur": 769.0,
-      "last_seen": "2026-12-25T13:28:30.344241+00:00",
+      "last_price_eur": 773.0,
+      "last_seen": "2026-12-26T12:46:38.188846+00:00",
       "lowest_price_eur": 769.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 18
@@ -50263,10 +50827,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 634.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 637.0
         }
       ],
-      "last_price_eur": 634.0,
-      "last_seen": "2026-12-25T13:28:31.811564+00:00",
+      "last_price_eur": 637.0,
+      "last_seen": "2026-12-26T12:46:39.219670+00:00",
       "lowest_price_eur": 634.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 20
@@ -50485,10 +51053,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 629.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 632.0
         }
       ],
-      "last_price_eur": 629.0,
-      "last_seen": "2026-12-25T13:28:31.811560+00:00",
+      "last_price_eur": 632.0,
+      "last_seen": "2026-12-26T12:46:39.219665+00:00",
       "lowest_price_eur": 628.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -50629,10 +51201,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 625.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 628.0
         }
       ],
-      "last_price_eur": 625.0,
-      "last_seen": "2026-12-25T13:28:31.811544+00:00",
+      "last_price_eur": 628.0,
+      "last_seen": "2026-12-26T12:46:39.219643+00:00",
       "lowest_price_eur": 625.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -50816,10 +51392,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 628.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 631.0
         }
       ],
-      "last_price_eur": 628.0,
-      "last_seen": "2026-12-25T13:28:31.811557+00:00",
+      "last_price_eur": 631.0,
+      "last_seen": "2026-12-26T12:46:39.219659+00:00",
       "lowest_price_eur": 628.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 16
@@ -51038,10 +51618,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 674.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 677.0
         }
       ],
-      "last_price_eur": 674.0,
-      "last_seen": "2026-12-25T13:28:31.811567+00:00",
+      "last_price_eur": 677.0,
+      "last_seen": "2026-12-26T12:46:39.219677+00:00",
       "lowest_price_eur": 674.0,
       "lowest_seen_date": "2026-12-22",
       "nights": 21
@@ -51763,10 +52347,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 714.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 717.0
         }
       ],
-      "last_price_eur": 714.0,
-      "last_seen": "2026-12-25T13:28:31.811571+00:00",
+      "last_price_eur": 717.0,
+      "last_seen": "2026-12-26T12:46:39.219684+00:00",
       "lowest_price_eur": 714.0,
       "lowest_seen_date": "2026-12-25",
       "nights": 18
@@ -52020,10 +52608,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 863.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 867.0
         }
       ],
-      "last_price_eur": 863.0,
-      "last_seen": "2026-12-25T13:28:31.811577+00:00",
+      "last_price_eur": 867.0,
+      "last_seen": "2026-12-26T12:46:39.219694+00:00",
       "lowest_price_eur": 863.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 21
@@ -54160,10 +54752,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 490.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 493.0
         }
       ],
-      "last_price_eur": 490.0,
-      "last_seen": "2026-12-25T13:28:30.828663+00:00",
+      "last_price_eur": 493.0,
+      "last_seen": "2026-12-26T12:46:38.587301+00:00",
       "lowest_price_eur": 488.0,
       "lowest_seen_date": "2026-12-18",
       "nights": 14
@@ -55199,10 +55795,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 630.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 633.0
         }
       ],
-      "last_price_eur": 630.0,
-      "last_seen": "2026-12-25T13:28:30.828697+00:00",
+      "last_price_eur": 633.0,
+      "last_seen": "2026-12-26T12:46:38.587338+00:00",
       "lowest_price_eur": 630.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 15
@@ -55752,10 +56352,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 483.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 485.0
         }
       ],
-      "last_price_eur": 483.0,
-      "last_seen": "2026-12-25T13:28:32.298253+00:00",
+      "last_price_eur": 485.0,
+      "last_seen": "2026-12-26T12:46:39.610413+00:00",
       "lowest_price_eur": 483.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -55913,10 +56517,14 @@
         {
           "date": "2026-12-25",
           "price_eur": 483.0
+        },
+        {
+          "date": "2026-12-26",
+          "price_eur": 485.0
         }
       ],
-      "last_price_eur": 483.0,
-      "last_seen": "2026-12-25T13:28:32.298267+00:00",
+      "last_price_eur": 485.0,
+      "last_seen": "2026-12-26T12:46:39.610427+00:00",
       "lowest_price_eur": 483.0,
       "lowest_seen_date": "2026-12-24",
       "nights": 14
@@ -56072,6 +56680,21 @@
       "lowest_price_eur": 514.0,
       "lowest_seen_date": "2026-12-11",
       "nights": 17
+    },
+    "ORD|2027-06-07|21": {
+      "depart_date": "2027-06-07",
+      "destination": "ORD",
+      "history": [
+        {
+          "date": "2026-12-26",
+          "price_eur": 486.0
+        }
+      ],
+      "last_price_eur": 486.0,
+      "last_seen": "2026-12-26T12:46:39.610433+00:00",
+      "lowest_price_eur": 486.0,
+      "lowest_seen_date": "2026-12-26",
+      "nights": 21
     },
     "URT|2027-07-15|15": {
       "depart_date": "2027-07-15",
